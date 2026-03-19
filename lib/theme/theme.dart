@@ -9,6 +9,7 @@ ThemeData themeData(BuildContext context) {
     appBarTheme: appBarTheme,
     primaryColor: kPrimaryColor,
     scaffoldBackgroundColor: Colors.white,
+    //整个视窗背景色
     colorScheme: ColorScheme.light(
       secondary: kSecondaryLightColor,
       // on light theme surface = Colors.white by default
@@ -19,10 +20,14 @@ ThemeData themeData(BuildContext context) {
     primaryIconTheme: IconThemeData(color: kPrimaryIconLightColor),
     textTheme: GoogleFonts.quicksandTextTheme().copyWith(
       bodySmall: GoogleFonts.quicksand().copyWith(color: kBodyTextColorLight),
-      bodyMedium: GoogleFonts.quicksand()
-          .copyWith(color: kBodyTextColorLight, fontWeight: FontWeight.bold),
-      bodyLarge: GoogleFonts.quicksand()
-          .copyWith(color: kTitleTextLightColor, fontSize: 20),
+      bodyMedium: GoogleFonts.quicksand().copyWith(
+        color: kBodyTextColorLight,
+        fontWeight: FontWeight.bold,
+      ),
+      bodyLarge: GoogleFonts.quicksand().copyWith(
+        color: kTitleTextLightColor,
+        fontSize: 20,
+      ),
     ),
   );
 }

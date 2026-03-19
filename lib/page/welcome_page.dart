@@ -3,7 +3,8 @@ import 'dart:io';
 import 'package:avatar_glow/avatar_glow.dart';
 import 'package:flutter/material.dart';
 import 'package:quit_smoke_plan/common/local/local_storage.dart';
-import 'dart:typed_data';
+import 'package:quit_smoke_plan/page/HomePage.dart';
+
 import '../common/config/config.dart';
 import '../common/config/size_config.dart';
 import '../static/currencies.dart';
@@ -65,17 +66,19 @@ class _WelcomePageState extends State<WelcomePage>
     });
     snapKey.currentState?.snap();
 
-    Future.delayed(Duration(seconds: 5), () {
-      LocalStorage.save(Config.START_TIME, stopDate.toIso8601String());
-      LocalStorage.save(Config.PRICE_PER_CIGARETTE, pricePerCigarette);
-      LocalStorage.save(Config.DAILY_CIGARETTES, dailyCigarettes);
-      LocalStorage.save(Config.CURRENCY, currency);
-      LocalStorage.save(Config.REASON, jsonEncode(reason));
+    Future.delayed(Duration(seconds: 1), ()  {
+      LocalStorage.saveString(Config.START_TIME, stopDate.toIso8601String());
+      LocalStorage.saveDouble(Config.PRICE_PER_CIGARETTE, pricePerCigarette);
+      LocalStorage.saveInt(Config.DAILY_CIGARETTES, dailyCigarettes);
+      LocalStorage.saveString(Config.CURRENCY, currency);
+      LocalStorage.saveString(Config.REASON, jsonEncode(reason));
 
-      // Navigator.of(context).pushReplacement(
-      //   MaterialPageRoute(builder: (BuildContext context) => HomeScreen()),
-      // );
-      print( LocalStorage.get(Config.REASON));
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute(builder: (BuildContext context) => Homepage()),
+      );
+
+      // String reason2 = await LocalStorage.get(Config.REASON);
+      // print( 'hello2${reason2}');
     });
   }
 
@@ -325,7 +328,7 @@ class _WelcomePageState extends State<WelcomePage>
         width: double.infinity,
         child: SafeArea(
           child: Column(
-            mainAxisAlignment: .spaceBetween,
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Container(color: Colors.red, child: router(context, index!)),
               Column(children: [_pageIndicators, _pageNavigation]),
