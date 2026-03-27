@@ -1,0 +1,5 @@
+{
+    "@@locale": "zh",
+    "hello": "你好",
+    "greeting": "你好，{name}！"
+}

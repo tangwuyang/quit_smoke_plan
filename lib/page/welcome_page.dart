@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:avatar_glow/avatar_glow.dart';
 import 'package:flutter/material.dart';
 import 'package:quit_smoke_plan/common/local/local_storage.dart';
-import 'package:quit_smoke_plan/page/HomePage.dart';
 
 import '../common/config/config.dart';
 import '../common/config/size_config.dart';
@@ -11,6 +10,8 @@ import '../static/currencies.dart';
 import '../static/lang.dart';
 import '../widget/snappable.dart';
 import 'package:intl/intl.dart';
+
+import 'HomePage.dart';
 class WelcomePage extends StatefulWidget {
   const WelcomePage({super.key});
 
@@ -74,7 +75,7 @@ class _WelcomePageState extends State<WelcomePage>
       LocalStorage.saveString(Config.REASON, jsonEncode(reason));
 
       Navigator.of(context).pushReplacement(
-        MaterialPageRoute(builder: (BuildContext context) => Homepage()),
+        MaterialPageRoute(builder: (BuildContext context) => HomePage()),
       );
 
       // String reason2 = await LocalStorage.get(Config.REASON);
@@ -91,7 +92,8 @@ class _WelcomePageState extends State<WelcomePage>
           child: Column(
             children: [
               Text(
-                langs[lang]["welcome"]["welcometext"],
+                //langs[lang]["welcome"]["welcometext"],
+                
                 style: Theme.of(context).textTheme.bodyLarge,
                 textAlign: TextAlign.center,
                 textScaleFactor: 1,

@@ -30,6 +30,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
 
   shared_preferences: 2.5.4
   image: ^4.8.0
@@ -42,6 +44,7 @@ dependencies:
   flutter_screenutil: ^5.9.3
   flutter_svg: ^2.2.4
   get: ^4.7.3
+  auto_size_text: ^3.0.0
 
 dev_dependencies:
   flutter_test:

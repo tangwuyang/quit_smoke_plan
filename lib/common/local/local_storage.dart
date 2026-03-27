@@ -28,13 +28,13 @@ class LocalStorage {
     prefs.setStringList(key, value);
   }
 
-  static get(String key) async {
-    SharedPreferences prefs = await SharedPreferences.getInstance();
-    return prefs.get(key);
-  }
-
   static remove(String key) async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     prefs.remove(key);
+  }
+
+  static get(String key) async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    return prefs.get(key);
   }
 }

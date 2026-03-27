@@ -41,7 +41,7 @@ class _SplashpageState extends State<Splashpage>
       // 已经设置过，直接进入首页
       if (mounted) {
         Navigator.of(context).pushReplacement(
-          MaterialPageRoute(builder: (context) => const Homepage()),
+          MaterialPageRoute(builder: (context) =>  HomePage()),
         );
       }
       return;
