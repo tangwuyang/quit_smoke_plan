@@ -1,0 +1,8 @@
+{
+    "hello": "你好日语",
+    "greeting": "你好日语，{name}！",
+    "helloWorld": "你好世界日语!",
+    "@helloWorld": {
+        "description": "你好日语描述"
+    }
+}

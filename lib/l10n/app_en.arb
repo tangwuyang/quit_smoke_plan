@@ -1,0 +1,40 @@
+{
+    "hello": "hello",
+    "greeting": "hello，{name}！",
+    "helloWorld": "Hello World!",
+    "@helloWorld": {
+        "description": "The conventional newborn programmer greeting"
+    },
+
+    "nWombats": "{count, plural, =0{no wombats} =1{1 wombat} other{{count} wombats}}",
+
+    "pronoun": "{gender, select, male{he} female{she} other{they}}",
+    "helloWorld2": "Hello! '{Isn''t}' this a wonderful day?",
+    "numberOfDataPoints": "Number of data points: {value}",
+    "@numberOfDataPoints": {
+        "description": "A message with a formatted int parameter",
+        "placeholders": {
+            "value": {
+                "type": "int",
+                "format": "compactCurrency",
+                "optionalParameters": {
+                    "decimalDigits": 2
+                }
+            }
+        }
+    },
+    "helloWorldOn": "time is {date}",
+    "@helloWorldOn": {
+        "description": "A message with a date parameter",
+        "placeholders": {
+            "date": {
+                "type": "DateTime",
+                "format": "yMd"
+            }
+        }
+    },
+    "stringList": "[\"Apple\", \"Banana\", \"Orange\"]",
+    "@stringList": {
+        "description": "JSON 格式的字符串数组，需在代码中解析"
+    }
+}

@@ -92,8 +92,7 @@ class _WelcomePageState extends State<WelcomePage>
           child: Column(
             children: [
               Text(
-                //langs[lang]["welcome"]["welcometext"],
-                
+                langs[lang]["welcome"]["welcometext"],
                 style: Theme.of(context).textTheme.bodyLarge,
                 textAlign: TextAlign.center,
                 textScaleFactor: 1,
