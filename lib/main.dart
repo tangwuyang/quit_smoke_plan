@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:quit_smoke_plan/l10n/app_localizations.dart';
 import 'package:quit_smoke_plan/page/SplashPage.dart';
 import 'package:quit_smoke_plan/page/animation_page.dart';
+import 'package:quit_smoke_plan/page/onboarding_page.dart';
 import 'package:quit_smoke_plan/page/smoking_harm_page.dart';
 import 'package:quit_smoke_plan/page/test/es_local.dart';
 import 'package:quit_smoke_plan/page/welcome_page.dart';
@@ -55,7 +56,7 @@ class _MyAppState extends State<MyApp> with SingleTickerProviderStateMixin{
             //   // 可以添加更多语言支持
             // ], //配置方式2
             supportedLocales: AppLocalizations.supportedLocales,
-            home: const EsLocal(),
+            home: const OnboardingPage(),
         ),
       ),
 
